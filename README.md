@@ -42,8 +42,3 @@ If you use **GM-HAD** in your research, please cite:
 
 Our detection code is built upon **Graph-Mamba**, **ACMamba**, and **SSN**.
 We sincerely thank the contributors of these excellent codebases.
-
-```
-
-如果你想更像标准 GitHub 开源项目，我也可以顺手帮你再补一版带 `Introduction / Dataset / Results / Contact` 的完整 README。
-```
