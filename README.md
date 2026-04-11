@@ -1,8 +1,8 @@
 
 # [JSTARS 2026] Graph Mamba for Fast Hyperspectral Anomaly Detection
 
-Official implementation of GM-HAD:[paper](https://ieeexplore.ieee.org/document/11478024)  
-[License](./LICENSE)
+Official implementation of GM-HAD : [paper](https://ieeexplore.ieee.org/document/11478024)  
+Released under the : [License](./LICENSE).
 
 ## 1. Requirements
 
