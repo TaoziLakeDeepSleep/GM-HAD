@@ -1,6 +1,4 @@
-下面是一版整理后的 `README.md`，你可以直接替换：
 
-````markdown
 # [JSTARS 2026] Graph Mamba for Fast Hyperspectral Anomaly Detection
 
 [论文链接](https://ieeexplore.ieee.org/document/11478024)  
