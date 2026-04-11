@@ -1,8 +1,8 @@
 
 # [JSTARS 2026] Graph Mamba for Fast Hyperspectral Anomaly Detection
 
-[论文链接](https://ieeexplore.ieee.org/document/11478024)  
-[许可证](./LICENSE)
+Official implementation of GM-HAD:[paper](https://ieeexplore.ieee.org/document/11478024)  
+[License](./LICENSE)
 
 ## 1. Requirements
 
@@ -38,5 +38,5 @@ If you use **GM-HAD** in your research, please cite:
 
 ## 4. Acknowledgment
 
-Our detection code is built upon **Graph-Mamba**, **ACMamba**, and **SSN**.
+Our detection code is built upon [**Graph-Mamba**](https://github.com/bowang-lab/Graph-Mamba), [**ACMamba**](https://github.com/PURE-melo/ACMamba), and [**SSN**](https://github.com/perrying/ssn-pytorch).
 We sincerely thank the contributors of these excellent codebases.
